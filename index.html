@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nur Asfari Pratama — Ekonomi Pembangunan</title>
+<meta name="description" content="Portofolio Nur Asfari Pratama, mahasiswa Ekonomi Pembangunan Universitas Muhammadiyah Makassar.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Backdrop ledger grid -->
+<div class="ledger-grid" aria-hidden="true"></div>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<nav class="nav" id="mainNav">
+  <a href="#beranda" class="nav__brand">N<span>A</span>P</a>
+  <ul class="nav__links">
+    <li><a href="#beranda" data-nav>Beranda</a></li>
+    <li><a href="#tentang" data-nav>Tentang</a></li>
+    <li><a href="#pendidikan" data-nav>Pendidikan</a></li>
+    <li><a href="#pengalaman" data-nav>Pengalaman</a></li>
+    <li><a href="#pencapaian" data-nav>Pencapaian</a></li>
+    <li><a href="#keahlian" data-nav>Keahlian</a></li>
+    <li><a href="#galeri" data-nav>Galeri</a></li>
+    <li><a href="#kontak" data-nav class="nav__cta">Kontak</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section id="beranda" class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow reveal">PORTOFOLIO</p>
+      <h1 class="hero__title reveal">
+        Nur Asfari<br><em>Pratama</em>
+      </h1>
+      <p class="hero__role reveal">
+        Mahasiswa S1 Ekonomi Pembangunan — Universitas Muhammadiyah Makassar
+      </p>
+      <p class="hero__desc reveal">
+        Membaca data, kebijakan, dan perilaku pasar sebagai satu kurva pertumbuhan yang sama.
+        Aktif di organisasi, magang di sektor perbankan &amp; telekomunikasi, dan senang meracik
+        keduanya menjadi analisis yang bisa dipakai.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#pengalaman" class="btn btn--primary">Lihat Pengalaman</a>
+        <a href="#kontak" class="btn btn--ghost">Hubungi Saya</a>
+      </div>
+    </div>
+
+    <div class="hero__chart reveal" aria-hidden="true">
+      <svg viewBox="0 0 560 360" id="growthChart" class="growth-svg">
+        <defs>
+          <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="var(--teal)"/>
+            <stop offset="100%" stop-color="var(--gold)"/>
+          </linearGradient>
+          <linearGradient id="fillGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--gold)" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="var(--gold)" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+
+        <g class="grid-lines">
+          <line x1="20" y1="60" x2="540" y2="60"/>
+          <line x1="20" y1="140" x2="540" y2="140"/>
+          <line x1="20" y1="220" x2="540" y2="220"/>
+          <line x1="20" y1="300" x2="540" y2="300"/>
+        </g>
+
+        <path class="chart-fill" d="M30,300 C110,290 140,260 190,235 C260,200 300,150 360,120 C420,90 460,80 530,45 L530,300 L30,300 Z" fill="url(#fillGrad)"/>
+        <path id="chartLine" class="chart-line" d="M30,300 C110,290 140,260 190,235 C260,200 300,150 360,120 C420,90 460,80 530,45" fill="none" stroke="url(#lineGrad)" stroke-width="3"/>
+
+        <g class="chart-points">
+          <circle cx="30" cy="300" r="5"></circle>
+          <text x="30" y="322">2023</text>
+          <circle cx="190" cy="235" r="5"></circle>
+          <text x="190" y="257">Magang · Telkom</text>
+          <circle cx="360" cy="120" r="5"></circle>
+          <text x="360" y="142">Magang · BNI</text>
+          <circle cx="530" cy="45" r="5"></circle>
+          <text x="500" y="30">Magang · BI</text>
+        </g>
+      </svg>
+    </div>
+
+    <a href="#tentang" class="scroll-cue" aria-label="Gulir ke bawah">
+      <span>Gulir</span>
+      <i></i>
+    </a>
+  </section>
+
+  <!-- TENTANG -->
+  <section id="tentang" class="section">
+    <div class="section__head reveal">
+      <p class="eyebrow">01 · Tentang</p>
+      <h2>Profil Saya</h2>
+    </div>
+
+    <div class="about">
+      <div class="about__photo reveal">
+        <img src="profile.jpg" alt="Foto Nur Asfari Pratama" width="320" height="428">
+        <span class="about__photo-tag">Makassar, ID</span>
+      </div>
+
+      <div class="about__body reveal">
+        <p>
+          Saya mahasiswa aktif Jurusan Ekonomi Pembangunan di Universitas Muhammadiyah Makassar,
+          terlibat dalam kegiatan akademik maupun non-akademik dan berkontribusi pada proyek tugas
+          kelompok serta individu terbaik. Saya memahami prinsip ekonomi pembangunan baik dari
+          sisi teori maupun praktik.
+        </p>
+        <p>
+          Selain itu, saya memiliki kemampuan interpersonal yang baik seperti komunikasi dan kerja
+          sama tim. Saat ini saya ingin terus mengembangkan kemampuan analisis ekonomi pada lingkup
+          profesional — siap berkontribusi dalam lingkungan kerja yang dinamis, kolaboratif, dan
+          terbuka terhadap perkembangan keterampilan baru.
+        </p>
+
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat__num">3.93</span>
+            <span class="stat__label">IPK dari 4.00</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">3</span>
+            <span class="stat__label">Pengalaman Magang</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">1</span>
+            <span class="stat__label">Medali Nasional</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">2023</span>
+            <span class="stat__label">Mulai Berkarya</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENDIDIKAN -->
+  <section id="pendidikan" class="section section--alt">
+    <div class="section__head reveal">
+      <p class="eyebrow">02 · Pendidikan</p>
+      <h2>Latar akademik</h2>
+    </div>
+
+    <div class="edu-card reveal">
+      <div class="edu-card__top">
+        <div>
+          <h3>S1 Ekonomi Pembangunan</h3>
+          <p class="edu-card__inst">Universitas Muhammadiyah Makassar</p>
+        </div>
+        <div class="edu-card__meta">
+          <span class="pill pill--mono">2023 — Sekarang</span>
+          <span class="pill pill--gold">IPK 3.93 / 4.00</span>
+        </div>
+      </div>
+
+      <p class="edu-card__label">Mata kuliah relevan</p>
+      <ul class="tag-list">
+        <li>Ekonomi Pembangunan</li>
+        <li>Ekonomi Moneter &amp; Fiskal</li>
+        <li>Perekonomian Indonesia</li>
+        <li>Ekonomi Internasional</li>
+        <li>Perencanaan Pembangunan</li>
+        <li>Ekonomi Regional</li>
+        <li>Ekonometrika</li>
+        <li>Manajemen Perbankan</li>
+        <li>Bank &amp; Lembaga Keuangan Non-Bank</li>
+        <li>Ekonomi Koperasi &amp; UMKM</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PENGALAMAN -->
+  <section id="pengalaman" class="section">
+    <div class="section__head reveal">
+      <p class="eyebrow">03 · Pengalaman</p>
+      <h2>Rekam jejak, dari organisasi ke bank sentral</h2>
+      <p class="section__sub">Disusun secara kronologis — setiap peran menambah satu titik pada kurva yang sama.</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item reveal">
+        <div class="timeline__marker"></div>
+        <div class="timeline__card">
+          <span class="pill pill--mono">2023 — Sekarang</span>
+          <h3>Sekretaris Bidang Media &amp; Komunikasi</h3>
+          <p class="timeline__org">HMJ Ekonomi Pembangunan</p>
+          <ul>
+            <li>Mengelola administrasi dan dokumentasi kegiatan organisasi.</li>
+            <li>Mengelola publikasi dan konten media sosial organisasi.</li>
+            <li>Mendukung komunikasi dan koordinasi pelaksanaan program kerja.</li>
+            <li>Aktif dalam public speaking dan penyampaian materi kegiatan.</li>
+            <li>Memberikan edukasi dasar editing dan konten digital ke generasi muda.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="timeline__item reveal">
+        <div class="timeline__marker"></div>
+        <div class="timeline__card">
+          <span class="pill pill--mono">Jul — Sep 2025</span>
+          <h3>Unit Admin Operasional / Business Support</h3>
+          <p class="timeline__org">PT Telkom Indonesia (Persero) Tbk — Telkom Akses Sulbagsel Makassar</p>
+          <ul>
+            <li>Monitoring dan analisis data untuk menilai efisiensi proses dan ketepatan distribusi informasi.</li>
+            <li>Mengelola dan memperbarui dokumen serta database pendukung operasional.</li>
+            <li>Mengolah dan memvisualisasikan data lewat spreadsheet sebagai dasar pengambilan keputusan.</li>
+            <li>Berkoordinasi lintas pihak untuk menjaga kesesuaian data dan kelancaran kegiatan.</li>
+            <li>Menyusun laporan ringkas hasil analisis dan progres pekerjaan.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="timeline__item reveal">
+        <div class="timeline__marker"></div>
+        <div class="timeline__card">
+          <span class="pill pill--mono">Feb — Mar 2026</span>
+          <h3>Bagian Pemasaran QRIS &amp; Kredit</h3>
+          <p class="timeline__org">PT Bank Negara Indonesia — BNI KC Mattoanging</p>
+          <ul>
+            <li>Komunikasi aktif dengan nasabah dan pelaku UMKM terkait layanan QRIS dan pengajuan kredit.</li>
+            <li>Terjun langsung ke lapangan menawarkan layanan QRIS &amp; kredit untuk digitalisasi transaksi UMKM.</li>
+            <li>Mengolah dan menganalisis data lewat spreadsheet sebagai bahan pengambilan keputusan.</li>
+            <li>Mengelola dokumen dan database pendukung operasional.</li>
+            <li>Menyusun laporan singkat hasil kegiatan dan progres pekerjaan.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="timeline__item reveal">
+        <div class="timeline__marker"></div>
+        <div class="timeline__card">
+          <span class="pill pill--mono">Jul — Sep 2026</span>
+          <h3>Manajemen Intern</h3>
+          <p class="timeline__org">Kantor Perwakilan Bank Indonesia Sulampua</p>
+          <ul>
+            <li>Mendukung administrasi dan operasional Divisi Manajemen Intern sesuai standar Bank Indonesia.</li>
+            <li>Mengolah, merekap, dan menganalisis data dengan Microsoft Excel untuk laporan operasional.</li>
+            <li>Mengelola dokumen, arsip, dan database internal demi akurasi data.</li>
+            <li>Menyusun laporan kegiatan dan dokumentasi sebagai bahan monitoring &amp; evaluasi.</li>
+            <li>Berkontribusi sebagai Concept Creator, Graphic Designer, dan Videographer dalam berbagai kegiatan Bank Indonesia.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PENCAPAIAN -->
+  <section id="pencapaian" class="section section--alt">
+    <div class="section__head reveal">
+      <p class="eyebrow">04 · Pencapaian</p>
+      <h2>Penghargaan</h2>
+    </div>
+
+    <div class="medal-card reveal">
+      <div class="medal-card__badge">
+        <svg viewBox="0 0 100 100" width="72" height="72" aria-hidden="true">
+          <circle cx="50" cy="38" r="26" fill="none" stroke="var(--gold)" stroke-width="4"/>
+          <circle cx="50" cy="38" r="17" fill="var(--gold)" opacity="0.18"/>
+          <path d="M38 60 L28 92 L50 80 L72 92 L62 60" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="medal-card__body">
+        <p class="pill pill--gold">Bronze Medal</p>
+        <h3>Nusantara Writing Festival 5 (NWF)</h3>
+        <p class="medal-card__meta">Lomba Essay Tingkat Nasional · Malang, Jawa Timur · 18 April 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAHLIAN -->
+  <section id="keahlian" class="section">
+    <div class="section__head reveal">
+      <p class="eyebrow">05 · Keahlian</p>
+      <h2>Yang saya bawa ke tim</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3>Analisis &amp; Kerja</h3>
+        <ul class="chip-list">
+          <li>Kemampuan Analitis</li>
+          <li>Problem Solving</li>
+          <li>Kerja Sama Tim</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Komunikasi</h3>
+        <ul class="chip-list">
+          <li>Keterampilan Komunikasi</li>
+          <li>Public Speaking &amp; Presentasi</li>
+          <li>Bahasa Indonesia (aktif)</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Perangkat &amp; Media</h3>
+        <ul class="chip-list">
+          <li>Microsoft Word</li>
+          <li>Microsoft Excel</li>
+          <li>Microsoft PowerPoint</li>
+          <li>Desain Grafis &amp; Videografi</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri" class="section section--alt">
+    <div class="section__head reveal">
+      <p class="eyebrow">06 · Galeri</p>
+      <h2>Dokumentasi &amp; momen</h2>
+      <p class="section__sub">Tambahkan foto kegiatan, magang, atau lomba. Foto tersimpan otomatis di perangkat ini.</p>
+    </div>
+
+    <div class="gallery reveal">
+      <label for="photoInput" class="gallery__drop" id="dropZone">
+        <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+          <path d="M24 6v24M24 6l-9 9M24 6l9 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8 34v4a4 4 0 0 0 4 4h24a4 4 0 0 0 4-4v-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span>Klik atau seret foto ke sini</span>
+        <small>JPG / PNG, disimpan lokal di browser Anda</small>
+        <input type="file" id="photoInput" accept="image/*" multiple hidden>
+      </label>
+
+      <div class="gallery__grid" id="galleryGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak" class="section contact">
+    <div class="contact__inner reveal">
+      <p class="eyebrow">07 · Kontak</p>
+      <h2>Mari berdiskusi soal peluang &amp; kolaborasi</h2>
+      <p class="section__sub">Terbuka untuk magang lanjutan, riset bersama, atau sekadar bertukar pandangan soal ekonomi pembangunan.</p>
+
+      <div class="contact__cards">
+        <a class="contact__card" href="tel:+6285348253233">
+          <span class="contact__label">Telepon / WhatsApp</span>
+          <span class="contact__value">+62 853-4825-3233</span>
+        </a>
+        <a class="contact__card" href="mailto:hello@asfahria@gmail.com">
+          <span class="contact__label">Surel</span>
+          <span class="contact__value">hello@asfahria@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Nur Asfari Pratama — Ekonomi Pembangunan, Universitas Muhammadiyah Makassar.</p>
+  <p class="footer__year">© <span id="year"></span> · Dibuat dengan niat baik dan secangkir kopi.</p>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lightboxClose" aria-label="Tutup">✕</button>
+  <img id="lightboxImg" src="" alt="Foto galeri diperbesar">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
